@@ -4,6 +4,5 @@ IMAGE_INSTALL:append = " os-install hwloc dmidecode starter \
 	vlan libpylon boost hdf5 python3-h5py cpupower libximc \
         turbostat rt-tests iputils-ping iputils-arping \
         net-snmp-client net-snmp-mibs python3-netsnmp perf \
-        libgccjit muparserx libtcc python3-scipy cpunoise \
-        dpdk dpdk-tools"
+        python3-scipy cpunoise dpdk dpdk-tools"
 
