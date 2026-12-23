@@ -20,10 +20,10 @@ SRC_URI:append = " \
     file://0002-percpu-Allocate-isolated-CPUs-percpu-pages-on-the-al.patch \
     file://0003-fork-Back-the-per-cpu-stack-caches-with-a-shared-poo.patch \
     file://0004-fork-Don-t-cache-kernel-stacks-on-isolated-CPUs.patch \
-    file://0005-x86-mm-Flush-all-TLBs-when-freeing-kernel-page-table.patch \
+    file://0005-x86-mm-Flush-all-TLBs-when-freeing-kernel-page-table-intel.patch \
     file://0006-x86-mm-pat-Flush-all-TLBs-for-scattered-CPA-ranges.patch \
     file://0007-x86-mm-Limit-INVLPGB-to-VA-in-invlpgb-flush-addr-nos.patch \
-    file://0008-memcg-Leave-isolated-CPUs-stocks-alone-in-drain-all.patch \
+    file://0008-memcg-Leave-isolated-CPUs-stocks-alone-in-drain-all-intel.patch \
     file://0009-sched-fair-Skip-unchanged-unlimited-bandwidth-update.patch \
     file://0010-rcu-Don-t-dirty-rcu-data-of-CPUs-that-stayed-quiesce.patch \
     file://0011-sched-cputime-Don-t-lock-isolated-runqueues-for-task.patch \
@@ -33,7 +33,6 @@ SRC_URI:append = " \
     file://0015-mm-vmstat-Don-t-dirty-idle-per-cpu-NUMA-counters-whe.patch \
     file://0016-fork-Hand-out-pooled-kernel-stacks-of-the-requested-node.patch \
     file://0017-sched-isolation-Log-each-strict-isolcpus-flag-at-boot.patch \
-    file://0018-x86-cpu-amd-Work-around-AMD-erratum-1718.patch \
     file://0019-sched-deadline-re-evaluate-the-tick-dependency-for-the-fair-server.patch \
     file://0020-mm-vmstat-Leave-isolated-CPUs-alone-in-vmstat_refresh.patch \
     file://0021-mm-Leave-isolated-CPUs-alone-in-the-page-table-sync-IPI.patch \
